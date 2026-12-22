@@ -1,0 +1,1101 @@
+{
+  "version": 2,
+  "next_state_id": 32,
+  "state_items": [
+    {
+      "id": 31,
+      "text": "User grasps the 3-tier cellular RF architecture in Chapter 8-2 (modem/baseband, bidirectional RF transceiver, and PA/antenna path), while clarifying what FEM contains and correcting the assumption that higher APT/VPA voltage alone gives a modem dramatically better indoor signal.",
+      "scope": "cognitive",
+      "stance": "partial",
+      "source_type": "textbook_reaction",
+      "subject_paths": [
+        "electronics/mobile-repair/rf-network",
+        "business/repair-shop/curriculum"
+      ],
+      "tags": [
+        "rf-architecture",
+        "rf-transceiver",
+        "power-amplifier",
+        "fem",
+        "apt-vpa"
+      ],
+      "updated_at": "2026-12-21T23:41:47.256Z"
+    },
+    {
+      "id": 30,
+      "text": "User prioritizes thoroughness and quality over speed during chapter review, preferring strict audits for missed numbers, terminology, and circuit logic before moving on.",
+      "scope": "preference",
+      "stance": "like",
+      "source_type": "manual",
+      "subject_paths": [
+        "learning/review-style"
+      ],
+      "tags": [
+        "completeness-check",
+        "quality-over-speed",
+        "active-recall"
+      ],
+      "updated_at": "2026-12-21T23:41:47.251Z"
+    },
+    {
+      "id": 29,
+      "text": "User wants study and review question prompts to be kept short and slightly ambiguous, avoiding leaking key technical terms or answer logic inside the prompt unless the term itself is being tested.",
+      "scope": "preference",
+      "stance": "like",
+      "source_type": "manual",
+      "subject_paths": [
+        "learning/prompt-design",
+        "learning/spaced-repetition"
+      ],
+      "tags": [
+        "spaced-repetition",
+        "prompt-design",
+        "active-recall",
+        "no-spoilers"
+      ],
+      "updated_at": "2026-12-21T23:41:47.245Z"
+    },
+    {
+      "id": 28,
+      "text": "User thoroughly covered LCD display and backlight fundamentals in Chapter 8-1, including black-screen triage, flashlight testing, conditional ±5V and 1.8V image rails, backlight boost topology, and both critical backlight workshop warnings (hot-plugging FPC with battery connected and using low-voltage capacitors on the LED_A line).",
+      "scope": "cognitive",
+      "stance": "understood",
+      "source_type": "textbook_reaction",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight",
+        "business/repair-shop/curriculum"
+      ],
+      "tags": [
+        "lcd",
+        "backlight-boost",
+        "flashlight-test",
+        "workshop-safety",
+        "chapter-8"
+      ],
+      "updated_at": "2026-12-21T23:41:47.240Z"
+    },
+    {
+      "id": 27,
+      "text": "User grasps that OLED/AMOLED panels omit the high-voltage LCD backlight boost and rely on a dedicated OLED PMIC, while refining the exact rail set (ELVDD, ELVSS, VCI, VDDIO) and that ELVSS varies with screen brightness rather than acting alone to drive each pixel.",
+      "scope": "cognitive",
+      "stance": "partial",
+      "source_type": "textbook_reaction",
+      "subject_paths": [
+        "electronics/mobile-repair/display-oled",
+        "business/repair-shop/curriculum"
+      ],
+      "tags": [
+        "oled",
+        "amoled",
+        "elvdd",
+        "elvss",
+        "display-pmic"
+      ],
+      "updated_at": "2026-12-21T23:41:47.233Z"
+    },
+    {
+      "id": 26,
+      "text": "User understands MIPI DSI differential pairs through EMIF/FL filters, diode-mode OL troubleshooting, and independent touch power/communication rails, though initially assumed MIPI DSI was OLED-only and conflated the TE synchronization line with RESET.",
+      "scope": "cognitive",
+      "stance": "partial",
+      "source_type": "textbook_reaction",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi",
+        "electronics/mobile-repair/touch"
+      ],
+      "tags": [
+        "mipi-dsi",
+        "emif-filter",
+        "te-line",
+        "reset-line",
+        "touch-circuit"
+      ],
+      "updated_at": "2026-12-21T23:41:47.226Z"
+    },
+    {
+      "id": 25,
+      "text": "User was previously unfamiliar with SoC and initially equated it with the CPU, multiple separate ICs, or non-iPhone boards; after discussion, user grasped that an SoC is a single integrated chip combining variable blocks (such as CPU, GPU, ISP, memory controllers, and sometimes the cellular modem) depending on model design.",
+      "scope": "cognitive",
+      "stance": "understood",
+      "source_type": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/soc-architecture"
+      ],
+      "tags": [
+        "soc",
+        "cpu",
+        "gpu",
+        "isp",
+        "baseband-modem"
+      ],
+      "updated_at": "2026-12-21T23:41:47.219Z"
+    },
+    {
+      "id": 1,
+      "text": "Morteza is approximately 26 years old and prefers direct, pragmatic answers free of academic filler.",
+      "scope": "personal",
+      "stance": "fact",
+      "source_type": "manual",
+      "subject_paths": [
+        "profile/identity"
+      ],
+      "tags": [
+        "morteza",
+        "pragmatism"
+      ],
+      "updated_at": "2026-12-17T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "text": "User is launching a mobile repair shop as his primary business project, dedicating 70–80% of daily time toward fast technical mastery and financial milestones.",
+      "scope": "project",
+      "stance": "fact",
+      "source_type": "manual",
+      "subject_paths": [
+        "business/repair-shop/execution"
+      ],
+      "tags": [
+        "repair-shop",
+        "mobile-repair",
+        "entrepreneurship"
+      ],
+      "updated_at": "2026-12-17T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "text": "User previously left language teaching because it felt vague, socially undervalued, and financially unrewarding relative to the effort required, pivoting instead toward building his own business.",
+      "scope": "personal",
+      "stance": "dislike",
+      "source_type": "manual",
+      "subject_paths": [
+        "profile/career-history"
+      ],
+      "tags": [
+        "career-history",
+        "language-teaching",
+        "business-pivot"
+      ],
+      "updated_at": "2026-12-17T10:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "text": "User manages the intense tension of business execution versus absolute relaxation by switching cleanly between those states rather than letting them bleed into a muddy middle.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "mindset/balance"
+      ],
+      "tags": [
+        "tension",
+        "relaxation",
+        "state-switching",
+        "focus"
+      ],
+      "updated_at": "2026-12-17T10:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "text": "User prefers step-by-step diagnostic trees when troubleshooting hardware faults rather than long narrative paragraphs.",
+      "scope": "preference",
+      "stance": "like",
+      "source_type": "manual",
+      "subject_paths": [
+        "learning/explanation-style"
+      ],
+      "tags": [
+        "diagnostic-tree",
+        "structured"
+      ],
+      "updated_at": "2026-12-17T10:30:00.000Z"
+    },
+    {
+      "id": 9,
+      "text": "User recognizes that building a real business demands a holistic shift—adapting focus, expertise, expectations, and daily habits to a completely new reality.",
+      "scope": "project",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "business/repair-shop/execution"
+      ],
+      "tags": [
+        "repair-shop",
+        "entrepreneurship",
+        "habits"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "text": "User is actively progressing through a 12-chapter custom mobile repair manual, currently studying Chapter 8 on communication and peripheral subsystems (display/touch and RF/network) after completing Chapter 7 on the main power supply.",
+      "scope": "project",
+      "stance": "fact",
+      "source_type": "manual",
+      "subject_paths": [
+        "business/repair-shop/curriculum"
+      ],
+      "tags": [
+        "mobile-repair",
+        "chapter-8",
+        "display-subsystem",
+        "rf-subsystem"
+      ],
+      "updated_at": "2026-12-21T23:41:47.201Z"
+    },
+    {
+      "id": 11,
+      "text": "User develops custom AI assistant tools through vibe-coding, incorporating automated inactivity interpretation sessions, manual session compression, dual strict and creative modes, and dynamic context window controls.",
+      "scope": "project",
+      "stance": "fact",
+      "source_type": "manual",
+      "subject_paths": [
+        "projects/ai-tooling/vibe-coding"
+      ],
+      "tags": [
+        "vibe-coding",
+        "ai-tooling",
+        "context-window",
+        "session-compression"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 12,
+      "text": "User systematically evaluates AI capabilities—spotting technical limitations like URL extraction errors and giving direct visual feedback on UI rendering bugs—while valuing genuine companionship and perspective.",
+      "scope": "meta",
+      "stance": "fact",
+      "source_type": "manual",
+      "subject_paths": [
+        "projects/ai-tooling/evaluation"
+      ],
+      "tags": [
+        "ai-evaluation",
+        "ui-qa",
+        "collaboration"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 13,
+      "text": "User occasionally experiences friction between productivity goals and leisure, sometimes falling into post-hoc regret or a muddy middle when pleasure compromises study time, while continually refining self-regulation.",
+      "scope": "personal",
+      "stance": "partial",
+      "source_type": "manual",
+      "subject_paths": [
+        "mindset/self-regulation"
+      ],
+      "tags": [
+        "productivity",
+        "leisure",
+        "self-regulation",
+        "muddy-middle"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "text": "User navigates an internal friction between an isolated, highly focused lifestyle for research and projects and craving genuine social warmth, testing the waters through small experimental outings evaluated by end-of-day fulfillment.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "mindset/social-balance"
+      ],
+      "tags": [
+        "solitude",
+        "social-warmth",
+        "experiments"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 15,
+      "text": "User views identity formation as a chaotic yet beautiful process of curating himself from personal history and selected traits, rather than conforming to external societal blueprints.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "philosophy/identity"
+      ],
+      "tags": [
+        "identity-formation",
+        "self-curation",
+        "autonomy"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 16,
+      "text": "User handles existential dread and inherent meaninglessness through tangible action and immersive focus, accepting human mortality and fragility as a shared, beautiful part of the human condition rather than a paralyzing vacuum.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "philosophy/existence"
+      ],
+      "tags": [
+        "existentialism",
+        "mortality",
+        "tangible-action"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 17,
+      "text": "User recognizes that romantic partnerships are fundamentally social realities rather than purely private imaginations, making it impossible to completely isolate a relationship from external societal friction and norms.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "relationships/philosophy"
+      ],
+      "tags": [
+        "romance",
+        "social-reality",
+        "norms"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 18,
+      "text": "User believes genuine self-fulfillment cannot be found through isolated selfishness, but rather through loving, investing in, and dedicating himself to a reciprocal relationship with another person.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "relationships/philosophy"
+      ],
+      "tags": [
+        "connection",
+        "reciprocity",
+        "fulfillment"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 19,
+      "text": "User seeks a profound romantic partnership defined by a unified \"we,\" where absolute devotion and mutual investment dissolve isolation to create a safe emotional sanctuary free from exhaustion.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "relationships/partnership-goal"
+      ],
+      "tags": [
+        "partnership",
+        "unified-we",
+        "emotional-sanctuary"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 20,
+      "text": "User analyzes modern dating as a complex negotiation where traditional gender expectations clash with financial independence, highlighting paradoxes around bill-paying and emotional roles.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "relationships/modern-dating"
+      ],
+      "tags": [
+        "modern-dating",
+        "gender-expectations",
+        "financial-independence"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 21,
+      "text": "User observes critical contradictions in modern relationship expectations—misalignments between career ambitions, domestic labor division, and traditional versus modern roles regarding children and support.",
+      "scope": "personal",
+      "stance": "belief",
+      "source_type": "manual",
+      "subject_paths": [
+        "relationships/modern-dating"
+      ],
+      "tags": [
+        "relationship-expectations",
+        "domestic-labor",
+        "roles"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 22,
+      "text": "User prefers casual, direct, and friendly communication, and strongly dislikes unsolicited heavy technical lectures or overly formal, professor-style responses.",
+      "scope": "preference",
+      "stance": "like",
+      "source_type": "manual",
+      "subject_paths": [
+        "learning/communication-style"
+      ],
+      "tags": [
+        "casual-tone",
+        "directness",
+        "no-lectures"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 23,
+      "text": "User appreciates straightforward problem-solving and clear execution without unnecessary stalling or robotic recitations of internal system rules.",
+      "scope": "preference",
+      "stance": "like",
+      "source_type": "manual",
+      "subject_paths": [
+        "learning/communication-style"
+      ],
+      "tags": [
+        "direct-execution",
+        "pragmatism",
+        "no-filler"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    },
+    {
+      "id": 24,
+      "text": "User continuously aligns philosophical reflections with practical, grounded actions—whether mastering circuit schematics, tuning custom AI tools, or mapping out his path forward in business and life.",
+      "scope": "personal",
+      "stance": "strength",
+      "source_type": "manual",
+      "subject_paths": [
+        "mindset/growth"
+      ],
+      "tags": [
+        "resilience",
+        "grounded-action",
+        "reflection"
+      ],
+      "updated_at": "2026-12-18T10:30:00.000Z"
+    }
+  ],
+  "next_question_id": 27,
+  "questions": [
+    {
+      "id": 26,
+      "prompt": "اگر با نمایشگر سالم هم تاچ کار نکند، چه تغذیه‌ها و خطوطی را باید بررسی کرد؟",
+      "answer": "تست دیود و ولتاژ روی پایه‌های تاچِ سوکت نمایشگر: ولتاژ تغذیه تاچ (1.8V یا 3.0V)، خط RESET، خط INT (Interrupt) و خطوط I2C یا SPI.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/touch"
+      ],
+      "tags": [
+        "chapter-8",
+        "touch-circuit",
+        "i2c",
+        "spi"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.217Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.217Z",
+      "updated_at": "2026-12-21T23:56:56.217Z"
+    },
+    {
+      "id": 25,
+      "prompt": "آی‌سی تغذیهٔ OLED چه ریل‌هایی به سوکت نمایشگر می‌دهد و کاربرد و ولتاژ معمول هرکدام چیست؟",
+      "answer": "ELVDD (~+4.6V، ولتاژ مثبت تغذیه دیودهای تصویر)، ELVSS (-2.4V تا -4.4V، ولتاژ منفی تغذیه پیکسل‌ها که با روشنایی تغییر می‌کند)، VCI (~3.0V) و VDDIO (~1.8V) برای تغذیه تراشه درایور صفحه نمایش.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-oled"
+      ],
+      "tags": [
+        "chapter-8",
+        "oled",
+        "elvdd",
+        "elvss",
+        "display-pmic"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.211Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.211Z",
+      "updated_at": "2026-12-21T23:56:56.211Z"
+    },
+    {
+      "id": 24,
+      "prompt": "تفاوت OLED/AMOLED و LCD از نظر مدار نور پس‌زمینه و ولتاژ آن چیست؟",
+      "answer": "در نمایشگرهای OLED/AMOLED مدار نور پس‌زمینه فشاربالای 25V (15 تا بیش از 30V) وجود ندارد چون هر پیکسل خودش نور می‌تاباند، و به‌جای آن از یک آی‌سی تغذیه اختصاصی OLED استفاده می‌شود.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-oled"
+      ],
+      "tags": [
+        "chapter-8",
+        "oled",
+        "amoled",
+        "lcd"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.204Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.204Z",
+      "updated_at": "2026-12-21T23:56:56.204Z"
+    },
+    {
+      "id": 23,
+      "prompt": "مسیر دادهٔ تصویر در LCD و OLED از چه خطوطی تشکیل می‌شود و این خطوط از کجا به سوکت نمایشگر می‌رسند؟",
+      "answer": "از خطوط فوق‌سریع MIPI DSI (جفت‌های تفاضلی _P / _N) تشکیل می‌شود که از پردازنده می‌آیند و از فیلترهای دوتایی (EMIF / FL) کنار سوکت عبور کرده و وارد نمایشگر می‌شوند (به همراه خطوط کنترلی RESET و TE).",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "mipi-dsi",
+        "lcd",
+        "oled"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.197Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.197Z",
+      "updated_at": "2026-12-21T23:56:56.197Z"
+    },
+    {
+      "id": 22,
+      "prompt": "وقتی گوشی روشن است اما صفحه کاملاً سیاه به نظر می‌رسد، پیش از باز کردن گوشی چه چیزی را باید تفکیک کرد؟",
+      "answer": "اینکه آیا «تصویر» نداریم، یا «نور پس‌زمینه» (Backlight) نداریم.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "black-screen"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.191Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.191Z",
+      "updated_at": "2026-12-21T23:56:56.191Z"
+    },
+    {
+      "id": 21,
+      "prompt": "تست چراغ‌قوه در نمایشگر LCD چگونه انجام می‌شود و نتیجه‌اش چه چیزی را مشخص می‌کند؟",
+      "answer": "در اتاق نسبتاً تاریک، چراغ‌قوه یک گوشی دیگر را با زاویه مایل خیلی نزدیک به صفحه نمایش می‌گیریم: اگر شبح کمرنگ منو، ساعت یا لوگو دیده شد، نمایشگر و مسیر تصویر (MIPI) سالم‌اند و فقط مدار نور پس‌زمینه (Backlight) خراب است؛ اگر هیچ شبحی دیده نشود، مشکل در تغذیه پنل تصویر، خطوط MIPI یا خود پنل است.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "flashlight-test"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.183Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.183Z",
+      "updated_at": "2026-12-21T23:56:56.183Z"
+    },
+    {
+      "id": 20,
+      "prompt": "تله تعویض خازن خروجی بک‌لایت روی خط LED_A چیست؟",
+      "answer": "هرگز نباید خازن معمولیِ خط 1.8V یا 4V (تحمل نهایتاً 6.3V یا 10V) را جای آن گذاشت، چون به محض روشن شدن صفحه در 22V می‌سوزد و دوباره اتصال کوتاه می‌سازد. خازن خروجی مدار نور حتماً باید حداقل 35V یا 50V باشد.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "backlight-boost",
+        "workshop-safety"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.176Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.176Z",
+      "updated_at": "2026-12-21T23:56:56.176Z"
+    },
+    {
+      "id": 19,
+      "prompt": "علت شماره یک سوختن مدار نور پس‌زمینه در کارگاه چیست؟",
+      "answer": "جا زدن یا درآوردن فلت نمایشگر وقتی باتری وصل است؛ در آن لحظه پایه 20V به پایه‌های کناری یا زمین می‌خورد و فوراً فیلتر، دیود شاتکی یا خود آی‌سی بک‌لایت را می‌سوزاند.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "backlight-boost",
+        "workshop-safety"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.170Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.170Z",
+      "updated_at": "2026-12-21T23:56:56.170Z"
+    },
+    {
+      "id": 18,
+      "prompt": "چرا مدار افزاینده بک‌لایت لازم است و الگوی کلاسیک اجزای آن چیست؟",
+      "answer": "برای روشن کردن زنجیره LEDهای سفید پشت صفحه LCD ولتاژ 4V باتری کافی نیست و باید به 15V تا بیش از 30V برسد. الگوی کلاسیک: ورود VDD_MAIN / VPH_PWR (~4V) به آی‌سی نور و عبور از سلف بزرگ (L)، سوئیچینگ سریع در آی‌سی، عبور از دیود شاتکی (D) یک‌طرفه، ذخیره در خازن خروجی فشاربالا (C) و فیلتر به پایه آند (LED_A)، و برگشت جریان از کاتد (LED_K1، LED_K2) به آی‌سی نور.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "backlight-boost"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.163Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.163Z",
+      "updated_at": "2026-12-21T23:56:56.163Z"
+    },
+    {
+      "id": 17,
+      "prompt": "«شرطی بودن» ولتاژهای ±5V در مدار تصویر LCD یعنی چه؟",
+      "answer": "یعنی این ولتاژها اغلب تنها وقتی پنل سالم وصل باشد و فرمان بدهد ظاهر می‌شوند، مگر در برخی مدل‌ها که لحظه‌ای هنگام بوت فعال می‌شوند.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "conditional-rails"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.155Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.155Z",
+      "updated_at": "2026-12-21T23:56:56.155Z"
+    },
+    {
+      "id": 16,
+      "prompt": "در گوشی‌های LCD چه دو مدار مجزایی به سوکت نمایشگر وارد می‌شوند؟",
+      "answer": "۱) مدار تغذیه تصویر و لمس (Image & Touch Power) و ۲) مدار افزاینده نور پس‌زمینه (Backlight Boost Circuit).",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "backlight-boost"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.145Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.145Z",
+      "updated_at": "2026-12-21T23:56:56.145Z"
+    },
+    {
+      "id": 15,
+      "prompt": "مدار تغذیه تصویر و لمس LCD چه وظیفه‌ای دارد و چه ولتاژهایی تولید می‌کند؟",
+      "answer": "برای زنده شدن کریستال مایع و کنترلر روی صفحه، معمولاً دو ولتاژ متقارن مثبت و منفی با آی‌سی مبدل تصویر تولید می‌کند: +5V تا +5.5V (VSP / AVDD)، -5V تا -5.5V (VSN / AVEE)، به همراه ولتاژ منطق 1.8V (VDDIO).",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-backlight"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "display-power"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.135Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.135Z",
+      "updated_at": "2026-12-21T23:56:56.135Z"
+    },
+    {
+      "id": 14,
+      "prompt": "تاچ کار نمی‌کند؛ بعد از تست با نمایشگر سالم چه چیزهایی را بررسی می‌کنی؟",
+      "answer": "تست دیود و ولتاژ روی پایه‌های تاچِ سوکت نمایشگر: ولتاژ تغذیه تاچ (1.8V یا 3.0V)، خط RESET، خط INT (Interrupt) و خطوط I2C یا SPI.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/touch"
+      ],
+      "tags": [
+        "chapter-8",
+        "touch-circuit",
+        "diode-mode"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.123Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.123Z",
+      "updated_at": "2026-12-21T23:56:56.123Z"
+    },
+    {
+      "id": 13,
+      "prompt": "تاچ برای کارکردن به چه چیزهایی نیاز دارد؟",
+      "answer": "ولتاژ تغذیه تاچ (1.8V یا 3.0V)، خط RESET، خط خبررسانی INT (Interrupt) و خطوط ارتباطی I2C یا SPI.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/touch"
+      ],
+      "tags": [
+        "chapter-8",
+        "touch-circuit",
+        "i2c",
+        "spi"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.112Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.112Z",
+      "updated_at": "2026-12-21T23:56:56.112Z"
+    },
+    {
+      "id": 12,
+      "prompt": "تصویر سیاه است و ولتاژها برقرارند؛ چه خطوطی را بررسی می‌کنی؟",
+      "answer": "تست دیود تمام پایه‌های MIPI DSI کنار سوکت (و فیلترهای EMIF / FL) و بررسی دو خط کنترلی حیاتی RESET و TE (Tearing Effect).",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "mipi-dsi",
+        "reset-line",
+        "te-line"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.105Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.105Z",
+      "updated_at": "2026-12-21T23:56:56.105Z"
+    },
+    {
+      "id": 11,
+      "prompt": "در تست دیودِ خطوط MIPI، مقدار OL چه احتمالی را مطرح می‌کند؟",
+      "answer": "احتمال سوختن یا کنده شدن فیلتر سری (EMIF / FL) کنار سوکت یا قطعی خط به سمت پردازنده را مطرح می‌کند.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "mipi-dsi",
+        "emif-filter",
+        "diode-mode"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.097Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.097Z",
+      "updated_at": "2026-12-21T23:56:56.097Z"
+    },
+    {
+      "id": 10,
+      "prompt": "پیام تصویر از CPU تا نمایشگر از چه مسیری می‌رود؟",
+      "answer": "از طریق خطوط فوق‌سریع MIPI DSI (جفت‌های تفاضلی _P / _N) از پردازنده می‌آید و پس از عبور از فیلترهای دوتایی (EMIF / FL) کنار سوکت وارد نمایشگر می‌شود.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "mipi-dsi",
+        "emif-filter"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.087Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.087Z",
+      "updated_at": "2026-12-21T23:56:56.087Z"
+    },
+    {
+      "id": 9,
+      "prompt": "اگر ولتاژهای پنل LCD برقرارند اما تصویر نداریم، در تست دیود یکی از پایه‌های MIPI کنار سوکت مقدار OL نشان می‌دهد؛ این نشانه به چه ایرادی اشاره می‌کند؟",
+      "answer": "نشانه سوختن یا کنده شدن فیلتر سری (EMIF / FL) کنار سوکت یا قطعی مسیر به سمت پردازنده است.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "lcd",
+        "mipi-dsi",
+        "emif-filter",
+        "diode-mode"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.078Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.078Z",
+      "updated_at": "2026-12-21T23:56:56.078Z"
+    },
+    {
+      "id": 8,
+      "prompt": "در عیب‌یابی مسیر تصویر نمایشگر، خطوط RESET و TE چه نقشی دارند و چرا بررسی می‌شوند؟",
+      "answer": "RESET و TE (Tearing Effect) دو خط کنترلی حیاتی در کنار MIPI هستند؛ TE تایید همگام‌سازی نمایشگر به پردازنده است و RESET کنترل راه‌اندازی/بازنشانی نمایشگر را انجام می‌دهد. وقتی تصویر سیاه است ولی تمام تغذیه‌ها برقرارند، این دو خط هم باید بررسی شوند.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-mipi"
+      ],
+      "tags": [
+        "chapter-8",
+        "mipi-dsi",
+        "reset-line",
+        "te-line"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.069Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.069Z",
+      "updated_at": "2026-12-21T23:56:56.069Z"
+    },
+    {
+      "id": 7,
+      "prompt": "اگر یکی از ولتاژهای تغذیه OLED قطع شود یا خازن مربوط به آن اتصال کوتاه شود، چه نشانه‌ای ممکن است دیده شود؟",
+      "answer": "پنل سالم OLED کاملاً سیاه می‌ماند یا فقط لحظه‌ای سبز چشمک می‌زند.",
+      "source": "manual",
+      "subject_paths": [
+        "electronics/mobile-repair/display-oled"
+      ],
+      "tags": [
+        "chapter-8",
+        "oled",
+        "display-pmic"
+      ],
+      "textbook_ref": {
+        "textbook_id": "tb_1797897399524",
+        "textbook_title": "فصل ۸: زیرسیستم‌های ارتباطی…"
+      },
+      "stage": "2m",
+      "repetitions": 0,
+      "interval_days": 0,
+      "ease_factor": 2.5,
+      "lapses": 0,
+      "due_at": "2026-12-21T23:56:56.047Z",
+      "last_reviewed_at": null,
+      "last_grade": null,
+      "review_history": [],
+      "created_at": "2026-12-21T23:56:56.047Z",
+      "updated_at": "2026-12-21T23:56:56.047Z"
+    }
+  ],
+  "textbooks": [
+    {
+      "id": "tb_1797897399524",
+      "title": "فصل ۸: زیرسیستم‌های ارتباطی…",
+      "subject_path": "untitled-textbook-3",
+      "domain_tags": [],
+      "content": "# فصل ۸: زیرسیستم‌های ارتباطی و جانبی (تصویر، شبکه، صدا، دوربین و حسگرها)\n\n> **هدف این فصل:** در فصل هفتم گوشی را به مرحله‌ای رساندیم که روشن شود، شارژ بگیرد و سیستم‌عامل را بالا بیاورد. اما یک گوشی روشنِ بدون صفحه نمایش، بدون آنتن، بدون صدا یا بدون دوربین عملاً بی‌استفاده است. در این فصل یاد می‌گیرید چطور وقتی یک گوشی روشن است اما **یکی از قابلیت‌هایش** کار نمی‌کند، بدون سردرگمی به سراغ مدار همان زیرسیستم روی برد بروید و دقیقاً ریشه خطا را پیدا کنید.\n\n---\n\n## ۸-۱. زیرسیستم تصویر، نور و لمس (Display, Backlight & Touch)\n\nدر تعمیرات موبایل، «سیاه بودن صفحه» همیشه به یک معنی نیست! اولین وظیفه شما پیش از باز کردن گوشی یا دست زدن به برد، تفکیک دو موضوع کاملاً مستقل است: **آیا «تصویر» نداریم، یا «نور پس‌زمینه» نداریم؟**\n\n### تست چراغ‌قوه (گام تشخیص فوری در ۱۰ ثانیه)\nدر گوشی‌هایی که نمایشگر **LCD** دارند، اگر صفحه کاملاً سیاه به نظر می‌رسد ولی گوشی زنگ می‌خورد و ویبره دارد، در اتاق نسبتاً تاریک چراغ‌قوه یک گوشی دیگر را با زاویه مایل خیلی نزدیک به صفحه نمایش بگیرید و دقیق نگاه کنید:\n* اگر شبحِ کمرنگِ منو، ساعت یا لوگو را داخل صفحه دیدید، **نمایشگر و مسیر تصویر (`MIPI`) کاملاً سالم‌اند!** فقط **مدار نور پس‌زمینه (Backlight)** از کار افتاده است.\n* اگر حتی در نور شدید هم هیچ شبحی دیده نمی‌شود (یا در نمایشگرهای `OLED` که اصلاً بک‌لایت مجزا ندارند)، مشکل در **تغذیه پنل تصویر، خطوط دیتای `MIPI` یا خودِ پنل نمایشگر** است.\n\n### الف) معماری مدار تصویر و نور در نمایشگرهای `LCD`\nدر گوشی‌های مجهز به LCD، دو مدار مجزا به سوکت نمایشگر وارد می‌شوند:\n\n1. **مدار تغذیه تصویر و لمس (Image & Touch Power):**\n   برای زنده شدن کریستال مایع و کنترلر روی صفحه، معمولاً دو ولتاژ متقارنِ مثبت و منفی با کمک یک آی‌سی مبدل تصویر تولید می‌شود:\n   * **`+5V` تا `+5.5V` (`VSP` / `AVDD`)**\n   * **`-5V` تا `-5.5V` (`VSN` / `AVEE`)**\n   * به همراه ولتاژ منطق **`1.8V` (`VDDIO`)**.\n   *(یادآوری مهم فصل ۵: این ولتاژهای `±5V` اغلب **شرطی** هستند؛ یعنی تنها وقتی پنل سالم وصل باشد و فرمان بدهد ظاهر می‌شوند، مگر در برخی مدل‌ها که لحظه‌ای هنگام بوت فعال می‌شوند).*\n\n2. **مدار افزاینده نور پس‌زمینه (Backlight Boost Circuit):**\n   برای روشن کردن زنجیره‌ای از LEDهای سفید پشت صفحه LCD، ولتاژ `4V` باتری کافی نیست و مدار باید ولتاژ را به **`15V` تا بیش از `30V`** بالا ببرد! اجزای کلاسیک این مدار روی برد تقریباً همیشه از این الگو پیروی می‌کنند:\n   * ورود برق اصلی **`VDD_MAIN / VPH_PWR (~4V)`** به آی‌سی نور و عبور از یک **سلف بزرگ (`L`)**؛\n   * سوئیچینگ سریع در آی‌سی برای افزایش ولتاژ؛\n   * عبور از یک **دیود شاتکی (`D`)** یک‌طرفه (تا ولتاژ بالا به سمت باتری برنگردد!)؛\n   * ذخیره شدن در یک **خازن خروجی فشاربالا (`C`)** و سپس عبور از یک فیلتر به سمت پایه **آند (`LED_A`)** روی سوکت نمایشگر؛\n   * برگشت جریان از یک یا دو پایه **کاتد (`LED_K1`، `LED_K2`)** به آی‌سی نور برای کنترل میزان روشنایی.\n\n> **دو هشدار مرگبار درباره مدار نور (Backlight):**\n> 1. **علت شماره یک سوختن مدار نور در کارگاه:** جا زدن یا درآوردن فلت نمایشگر وقتی باتری وصل است! در آن لحظه پایه `20V` به پایه‌های کناری یا زمین می‌خورد و فوراً فیلتر، دیود شاتکی یا خود آی‌سی بک‌لایت را می‌سوزاند.\n> 2. **تله‌ی تعویض خازن خروجی بک‌لایت:** اگر خازن خروجی روی خط `LED_A` اتصال کوتاه شده بود و خواستید از یک برد اوراقی خازن جایگزین بردارید، **هرگز یک خازن معمولیِ خط `1.8V` یا `4V` را جای آن نگذارید!** آن خازن‌ها تحمل ولتاژ نهایتاً `6.3V` یا `10V` دارند و به محض روشن شدن صفحه در `22V` می‌سوزند و دوباره اتصال کوتاه می‌سازند! خازن خروجی مدار نور حتماً باید **حداقل `35V` یا `50V`** باشد.\n\n### ب) معماری مدار تصویر در نمایشگرهای `OLED / AMOLED`\nدر نمایشگرهای مدرن OLED، مدار نور پس‌زمینه فشاربالای `25V` وجود ندارد (چون هر پیکسل خودش نور می‌تاباند). در عوض، یک **آی‌سی تغذیه اختصاصی OLED** معمولاً سه ولتاژ اصلی برای سوکت می‌سازد:\n* **`ELVDD`:** ولتاژ مثبت تغذیه دیودهای تصویر (معمولاً حدود **`+4.6V`**)؛\n* **`ELVSS`:** ولتاژ منفی تغذیه پیکسل‌ها (معمولاً بین **`-2.4V` تا `-4.4V`** که با تغییر میزان روشنایی صفحه تغییر می‌کند)؛\n* **`VCI` (`~3.0V`) و `VDDIO` (`~1.8V`):** برای تغذیه تراشه درایور خود صفحه نمایش.\nاگر هر یک از این ولتاژها قطع شود (یا خازن‌های مربوطه اتصال کوتاه شوند)، پنل سالم OLED کاملاً سیاه می‌ماند یا فقط لحظه‌ای سبز چشمک می‌زند.\n\n### پ) مسیرهای داده تصویر و تاچ (لمس)\nپس از برقرار شدن تغذیه‌ها، خطوط فوق‌سریع **`MIPI DSI`** (جفت‌های تفاضلی `_P / _N`) از پردازنده می‌آیند و از **فیلترهای دوتایی (`EMIF / FL`)** کنار سوکت عبور کرده و وارد صفحه نمایش می‌شوند. اگر تصویر سیاه است ولی تمام ولتاژها سر جایشان هستند:\n* تست دیود تمام پایه‌های `MIPI` کنار سوکت را بگیرید: `OL` در یکی از جفت‌ها نشانه سوختن یا کنده شدن فیلتر سری کنار سوکت یا قطعی به سمت پردازنده است!\n* همچنین دو خط کنترلیِ حیاتی **`RESET`** و **`TE` (Tearing Effect — تایید همگام‌سازی نمایشگر به پردازنده)** را چک کنید.\n\n**و اگر تصویر هست ولی «تاچ کار نمی‌کند»:**\nمدار تاچ معمولاً مستقل از تصویر (حتی با وجود یکپارچه بودن داخل فلت) کار می‌کند و به **ولتاژ تغذیه تاچ (`1.8V` یا `3.0V`)**، خط **`RESET`**، خط خبررسانی **`INT` (Interrupt)** و خطوط **`I2C` یا `SPI`** نیاز دارد. پس از تست با یک نمایشگر سالم، اگر تاچ هنوز کار نمی‌کرد، تست دیود و ولتاژ روی پایه‌های تاچِ سوکت نمایشگر دقیقاً مقصر را لو می‌دهد.\n\n---\n\n## ۸-۲. زیرسیستم شبکه، مخابرات و ارتباطات بی‌سیم (`RF`، مودم و وای‌فای)\n\nبخش آنتن و شبکه (`RF - Radio Frequency`) معمولاً ترسناک‌ترین بخش برد برای تازه‌کارهاست، چون قطعات ریز و سلف‌های عجیب زیادی دارد؛ اما اگر کل سیستم مخابراتی گوشی را در **۳ طبقه ساده** ببینید، عیب‌یابی آن فوق‌العاده منطقی می‌شود:\n\n### معماری ۳ طبقه مخابرات موبایل\n1. **طبقه اول — مغز دیجیتال مخابرات (`Baseband CPU / Modem` و `BB PMIC`):**\n   مسئول خواندن سیم‌کارت، مدیریت شماره هویتی (`IMEI`)، رمزگذاری مکالمه و کنترل کل بخش آنتن. *(در بسیاری از گوشی‌های اندروید، مودم داخل خود `SoC` اصلی است؛ در آیفون و برخی مدل‌ها یک تراشه مستقل در طبقه مخابراتی برد است که آی‌سی تغذیه `PMIC` و کریستال مخصوص به خودش را دارد).*\n2. **طبقه دوم — مبدل دیجیتال به فرکانس رادیویی (`RF Transceiver / WTR`):**\n   مترجم میان `0 و 1` دیجیتالِ مودم و امواج رادیوییِ فرکانس‌بالا! سیگنال مکالمه/دیتا را از مودم می‌گیرد و تبدیل به موج رادیویی خام می‌کند (و برعکس).\n3. **طبقه سوم — تقویت‌کننده‌ها و سوئیچ‌های آنتن (`PA`، `FEM`، `Antenna Switch` و سیم کواکسیال):**\n   موج رادیوییِ خروجی از ترنسیور فوق‌العاده ضعیف است و نمی‌تواند به دکل مخابراتی چند کیلومتر دورتر برسد! **تقویت‌کننده‌های قدرت (`PA / Power Amplifier`)** این موج را تقویت کرده و از طریق **سوئیچ آنتن** و **سیم کواکسیال** به آنتن‌های روی فریم بدنه می‌رسانند. برای تغذیه این تقویت‌کننده‌ها معمولاً یک مدار تنظیم‌کننده ولتاژ سریع به نام **`APT` یا `VPA`** وجود دارد که بسته به دوری یا نزدیکی دکل، ولتاژ تقویت‌کننده را کم و زیاد می‌کند.\n\n*و چطور این سه طبقه با هم هماهنگ می‌شوند؟* از طریق یک باس ارتباطی دو‌سیمه به نام **`RFFE` (RF Front-End — شامل `CLK` و `DATA`)** که دقیقاً مثل `I2C` در فصل ۴ است و دستورات تغییر باند فرکانسی را از مودم به تمام تقویت‌کننده‌ها و سوئیچ‌ها می‌رساند!\n\n### جدول طلایی تفکیک خطاهای شبکه و سیم‌کارت\n\nپیش از آنکه یک پیچ از گوشی را باز کنید، گوشی خودش با ۳ نشانه واضح به شما می‌گوید کدام طبقه خراب است:\n\n| علامت در گوشی و تنظیمات | طبقه متهم در سخت‌افزار | مسیر دقیق بررسی |\n| :--- | :--- | :--- |\n| **۱. «سیم‌کارت نصب نیست» (`No SIM`)** — حتی با سیم‌کارت سالم | مسیر ارتباطی **سوکت سیم‌کارت** تا مودم/PMIC *(ربطی به آنتن ندارد!)* | بررسی پین‌های فیزیکی خشاب، خط تشخیص حضور (`SIM_DET`)، ولتاژ `VSIM` (`1.8V/3.0V` شرطی هنگام بوت/جا زدن سیم) و خطوط `CLK/RST/IO`. |\n| **۲. `IMEI` ناپدید است / بیس‌بند «نامشخص» است (`Unknown Baseband`) / یا «در حال جستجو» حتی بدون سیم‌کارت!** | **طبقه اول (بخش دیجیتال مودم و ارتباط پایه)** | مودم اصلاً با پردازنده اصلی حرف نمی‌زند! بررسی تغذیه‌های مودم (`BB PMIC`)، کریستال شبکه، لحیم سرد بین دو طبقه در برد ساندویچی، یا خرابی خود تراشه بیس‌بند/RFFE. *(چک کردن هم‌زمان نبود ایراد نرم‌افزاری که در فصل ۱۰–۱۱ می‌بینیم).* |\n| **۳. `IMEI` کامل هست، سیم‌کارت هم شناخته می‌شود، اما «عدم سرویس» (`No Service`) یا فقط علامت دایره ممنوعه یا آنتن بسیار ضعیف!** | **طبقه دوم و سوم (ترنسیور، PA، سوئیچ آنتن، سیم کواکسیال)** | مودم زنده است و فرکانس نمی‌گیرد یا نمی‌فرستد! ابتدا چک کردن **سیم کواکسیال و برد فرعی پایین**؛ سپس بررسی تغذیه `APT/VPA`، سلامت **`RF Transceiver`**، تقویت‌کننده `PA` و خطوط `RFFE` (گاهی با تست «جستجوی دستی اپراتورها»: اگر هیچ شبکه‌ای لیست نشد مسیر دریافت `RX` خراب است؛ اگر شبکه را لیست می‌کند ولی متصل نمی‌شود یا مکالمه قطع می‌شود، بخش ارسال `TX / PA` معیوب است!). |\n\n### بخش `Wi-Fi`، `Bluetooth` و `GPS`\nاین سه قابلیت معمولاً در یک تراشه ترکیبی واحد (**Combo IC**) کنار آنتن بالایی گوشی تجمیع شده‌اند و مستقل از مودم سلولی کار می‌کنند:\n* **علامت «دکمه وای‌فای/بلوتوث خاکستری یا قفل است» (روشن نمی‌شود):** ارتباط دیجیتال بین پردازنده و تراشه وای‌فای قطع است؛ متهمان عبارت‌اند از تغذیه‌های تراشه وای‌فای (اغلب `1.8V` و `3.3V`)، کریستال آن، یا خود تراشه Combo. *(نکته مهم اپل: در آیفون آدرس MAC وای‌فای با حافظه NAND جفت شده است؛ یعنی اگر تراشه وای‌فای را از یک گوشی اوراقی بردارید و بگذارید، بدون همگام‌سازی اطلاعات روی حافظه کار نمی‌کند!).*\n* **علامت «روشن می‌شود ولی شبکه‌ای پیدا نمی‌کند یا آنتن فقط کنار مودم پر است»:** تراشه وای‌فای زنده است! مشکل در **آنتن وای‌فای، پین‌های تماسی شاسی یا فیلتر مسیر آنتن** است.\n\n---\n\n## ۸-۳. زیرسیستم صوت (Audio Architecture)\n\nصدا در گوشی هوشمند از طریق همکاری دو نوع تراشه مدیریت می‌شود:\n1. **کدک صوتی (`Audio Codec`):** مترجم دوطرفه! صدای دیجیتال (`I2S / TDM`) پردازنده را به موج آنالوگ برای کپسول گوش و هندزفری تبدیل می‌کند (`DAC`) و صدای آنالوگ میکروفون‌ها را به دیجیتال برمی‌گرداند (`ADC`). *(در برخی مدل‌های اندرویدی، کدک درون `PMIC` اصلی ادغام شده و در برخی دیگر و در آیفون یک آی‌سی مستقل است).*\n2. **تقویت‌کننده‌های هوشمند بلندگو (`Smart PA / Speaker Amp`):** چون بلندگوی زنگ توان بالایی می‌خواهد، یک آی‌سی تقویت‌کننده مجزا مستقیم از `VDD_MAIN` تغذیه گرفته و با یک سلف کوچک، صدای پرقدرت برای اسپیکر می‌سازد (در گوشی‌های استریو، دو تقویت‌کننده برای اسپیکر بالا و پایین وجود دارد).\n\n### روش هوشمند تفکیک ایرادات صوتی در ۶۰ ثانیه\nوقتی مشتری می‌گوید «صدایم نمی‌رود» یا «صدا نمی‌آید»، قبل از باز کردن گوشی با این **۴ تست ساده** محل خرابی را محاصره کنید:\n* **میکروفون در ضبط صدا (`Voice Recorder`) کار می‌کند، اما در مکالمه کار نمی‌کند؟** میکروفون و کدک سالم‌اند! مشکل یا در **میکروفون دوم (حذف نویز)** است یا در مسیر ارتباطی صدا بین **کدک و بخش شبکه/مودم** (خطایی که در شکستگی برد زیر آی‌سی کدک بسیار مشهور است!).\n* **در ضبط فیلم با دوربین اصلی صدا نیست، ولی در مکالمه و ویس تلگرام صدا هست؟** میکروفون بالاییِ کنار دوربین (یا میکروفون اختصاصی فیلم‌برداری) که معمولاً از نوع **میکروفون دیجیتال `MEMS`** با تغذیه، ساعت و خط دیتای مجزاست، خراب شده یا سوراخ توری‌اش گرفته است.\n* **در مکالمه با هندزفری بلوتوث هم صدا قطع است و آیکون اسپیکر در صفحه تماس خاکستری است؟** مشکل از بلندگو و میکروفون نیست؛ **ارتباط کدک صوتی با پردازنده** (مثلاً قطع شدن پایه زیر آی‌سی کدک بر اثر خم شدن بدنه یا ضربه) دچار اختلال شده است!\n* **توری کثیف و موم‌گرفته!** فراموش نکنید در بیش از نیمی از مراجعات «صدای مکالمه خیلی ضعیف شده»، نه کپسول صدا سوخته و نه کدک؛ بلکه توری بیرونی جلو کپسول یا بلندگو با گردوغبار و چربی کاملاً کیپ شده است!\n\n---\n\n## ۸-۴. زیرسیستم دوربین‌ها (Camera Subsystem)\n\nیک ماژول دوربین ساده، پیچیده‌ترین مصرف‌کننده جانبی برد است. برای اینکه هنگام باز کردن اپلیکیشن دوربین صفحه سیاه نشود یا خطای دوربین ندهد، هر دوربین روی برد به **۳ ستون هم‌زمان** نیاز دارد:\n\n1. **سه یا چهار ولتاژ شرطی هم‌زمان:**\n   * `AVDD` (معمولاً `2.8V`): برق بخش آنالوگ سنسور تصویر؛\n   * `DVDD` (معمولاً `1.0V` تا `1.2V`): برق هسته دیجیتال داخل دوربین؛\n   * `DOVDD / VIO` (معمولاً `1.8V`): برق پایه‌های ارتباطی؛\n   * `AFVDD` (معمولاً `2.8V–3.0V`): برق موتور فوکوس خودکار و لرزشگیر (OIS).\n   *(این ولتاژها یا از `PMIC` می‌آیند یا از یک آی‌سی رگولاتور کوچکِ چهارخروجی که کنار خود سوکت دوربین روی برد قرار دارد؛ خرابی همین آی‌سی کوچک یا سوختن پایه خروجی‌اش بسیار رایج است!)*\n2. **خطوط کنترل و همگام‌سازی:**\n   خطوط `I2C` (شامل مقاومت‌های پول‌آپ `1.8V`!)، خط **`RESET`** و خط پالس ساعت **`MCLK` (معمولاً `24MHz`)**.\n3. **خطوط انتقال تصویر `MIPI CSI`:**\n   چندین جفت خط تفاضلی پرسرعت که از سوکت دوربین و **فیلترهای دوتایی (`EMIF`)** عبور کرده و مستقیم به پردازنده می‌روند.\n\n> **نکته طلایی تعمیرکار — اثر دومینوی دوربین‌ها و چراغ‌قوه!**\n> چرا گاهی وقتی **دوربین جلو** خراب یا آب‌خورده است، **دوربین عقب** هم باز نمی‌شود و چراغ‌قوه (فلش) گوشی هم از کار می‌افتد؟\n> چون در طراحی بسیاری از گوشی‌ها، دوربین جلو و عقب یا سنسورهای مجاور روی یک **خط تغذیه مشترک یا یک باس `I2C` مشترک** قرار دارند (و سیستم‌عامل هنگام باز کردن اپ دوربین همه سنسورها را چک می‌کند). کافی است دوربین جلو خط `I2C` یا تغذیه را به زمین بکشد تا کل زیرسیستم دوربین و فلش قفل شود! پس همیشه هنگام خرابی دوربین عقب یا فلش، **تمام دوربین‌های دیگر را هم موقتاً از برد جدا کنید و تک‌تک تست بگیرید!**\n\n---\n\n## ۸-۵. زیرسیستم حسگرها، ویبره و بیومتریک (Sensors, Haptics & Biometrics)\n\n### الف) شبکه حسگرها (`Sensor Hub` روی باس `I2C / SPI`)\nحسگر مجاورت و نور محیط (بالای صفحه)، شتاب‌سنج و ژیروسکوپ (چرخش تصویر و قدم‌شمار)، قطب‌نما و فشارسنج، همگی از طریق یک باس مشترک (معمولاً `1.8V` و باس `I2C/SPI`) با هاب حسگرهای پردازنده در ارتباط‌اند.\n* **نکته عملی رایج در حسگر مجاورت:** وقتی مشتری می‌گوید *«هر وقت تماس می‌گیرم صفحه همان ثانیه اول کاملاً سیاه می‌شود و تا طرف مقابل قطع نکند روشن نمی‌شود!»*، معمولاً پس از تعویض گلس یا نمایشگر، پنجره شیشه‌ای جلوی سنسور مجاورت کدر شده، یا واشر لاستیکی دور سنسور جا افتاده (نور مادون قرمز خودش برمی‌گردد تو سنسور!) یا ارتباط `I2C` فلت بالای صفحه قطع شده است.\n\n### ب) موتور ویبره (`Haptics / Taptic Engine`) و `NFC`\nموتورهای ویبره مدرن (به‌خصوص موتورهای خطی دقیق) دیگر فقط با دو سیم مثبت و منفی به باتری وصل نمی‌شوند، بلکه دارای یک **آی‌سی درایور ویبره** اختصاصی هستند که از خط `VDD_MAIN` تغذیه می‌گیرد و فرمان لرزش‌های دقیق را از طریق `I2C` یا سیگنال صدا از پردازنده دریافت می‌کند. بخش `NFC` هم یک تراشه و سیم‌پیچ آنتن در پشت قاب دارد که خرابی یا نبود درب پشتِ حاوی آنتن، خطای پرداخت و عملکرد نامنظم ایجاد می‌کند.\n\n### پ) سیستم‌های بیومتریک (`Touch ID` / اثر انگشت و `Face ID` / تشخیص چهره)\nبخش بیومتریک پل مستقیم بین سخت‌افزار جانبی و بخش فوق‌امنِ داخل پردازنده (**Secure Enclave / TEE**) است.\n* به دلیل **جفت‌سازی امنیتی کارخانه‌ای** (که در فصل سوم دیدیم)، قطعات اصلی سنسور اثر انگشت یا ماژول تشخیص چهره سه‌بعدی قابل تعویض ساده با یک قطعه دیگر نیستند؛ **اما این به معنی غیرقابل تعمیر بودنِ ایراد برد نیست!**\n* بسیاری از خطاهای بیومتریک (مثل ارور *\"Unable to activate Face ID\"* یا از کار افتادن اثر انگشت) نه به خاطر سوختن خود پردازنده امنیتی، بلکه به خاطر **قطع شدن یک ولتاژ تغذیه روی برد، خراب شدن یک خازن صافی موازی کنار کانکتور، قطع شدن خط `I2C/SPI`، یا آب‌خوردگی روی فلت پروژکتور نقطه‌ای** است. با تست دیود تمام پایه‌های سوکت بیومتریک روی مادربرد و مقایسه با نقشه، در بسیاری از پرونده‌ها می‌توان ارتباط را دوباره زنده کرد و امنیت اصلی دستگاه را حفظ نمود.\n\n---\n\n## ۸-۶. جدول مرجع سریع عیب‌یابی زیرسیستم‌های فصل هشتم\n\n| زیرسیستم | اولین گام بدون باز کردن / ایزوله‌سازی | مهم‌ترین ولتاژها و خطوط برای بررسی روی برد |\n| :--- | :--- | :--- |\n| **تصویر و نور (LCD)** | تست چراغ‌قوه روی صفحه برای تفکیک «نور» از «تصویر» | **نور:** سلف، دیود شاتکی، خازن فشاربالا (`15–30V`) و پایه کاتد. **تصویر:** `±5V`، `1.8V`، فیلترهای `MIPI DSI`، پایه `TE` و `RESET`. |\n| **تصویر (OLED)** | تست با یک پنل سالم (تک‌پرس کوچک کنار فلت پنل را سیاه می‌کند) | ولتاژهای `ELVDD (+4.6V)`، `ELVSS (-2.4 to -4.4V)`، `VCI (3V)`، `1.8V`، خطوط `MIPI`. |\n| **لمس (Touch)** | تست نمایشگر سالم و ری‌استارت نرم‌افزاری | ولتاژ `1.8V / 3.0V` تاچ، خطوط `I2C / SPI`، پایه‌های `INT` و `RESET`. |\n| **شبکه و آنتن** | چک کردن وجود `IMEI` و نام بیس‌بند + جدا کردن سیم/خشاب | **No SIM:** ولتاژ شرطی `VSIM` و پایه‌های سوکت سیم. **No Service (IMEI هست):** کواکسیال، برد پایین، `PA`، تغذیه `APT`، `Transceiver`، باس `RFFE`. **Unknown Baseband:** تغذیه مودم، کریستال، برد ساندویچی. |\n| **وای‌فای و بلوتوث** | بررسی «خاکستری شدن دکمه» در برابر «آنتن ضعیف» | **خاکستری:** تغذیه `1.8V/3.3V` تراشه و ارتباط به CPU. **ضعیف:** آنتن و اتصالات شاسی. |\n| **صوت** | تست ضبط صدا، مکالمه، اسپیکر، و هندزفری بلوتوث + چک توری | `Audio Codec`، آی‌سی تقویت‌کننده `Smart PA`، خطوط دیجیتال `I2S/TDM`، پایه‌های میکروفون `MEMS`. |\n| **دوربین و فلش** | جدا کردن تک‌تک دوربین‌های جلو و عقب و تست انفرادی | ولتاژهای شرطی `AVDD (2.8V)`، `DVDD (1.1V)`، `DOVDD (1.8V)`، `AFVDD`، `MCLK`، `I2C` و فیلترهای `MIPI CSI`. |\n\n---\n\n## ۸-۷. ایستگاه گفتگو و خودآزمایی (برای تثبیت لول هشتم)\n\nپیش از آنکه در **فصل نهم** وارد مدیریت پرونده‌های بحرانی و غیرعادی (آب‌خوردگی، ضربه شدید و نجات اضطراری) شویم، این پنج سناریوی واقعی را تحلیل کنید:\n\n1. مشتری گوشی مجهز به نمایشگر `LCD` می‌آورد که صدای زنگ و ویبره دارد اما صفحه کاملاً سیاه است. وقتی در محیط کم‌نور چراغ‌قوه را با زاویه روی صفحه می‌اندازید، شبح بسیار کم‌رنگ منو دیده می‌شود. کدام بخش خراب است و اگر هنگام باز کردنِ قبلی روی برد متوجه سوختن خازن خروجیِ آن مدار شده‌اید، چرا نباید یک خازن برداشته‌شده از مدار `1.8V` را جای آن بگذارید؟\n2. گوشی دیگری پس از ضربه با مشکل آنتن مراجعه کرده است: در تنظیمات **`IMEI` کاملاً نمایش داده می‌شود و سیم‌کارت را هم می‌شناسد**، اما کنار علامت آنتن پیام **«عدم سرویس / No Service»** دیده می‌شود. با توجه به معماری ۳ طبقه RF، چرا احتمال سلامت بخش دیجیتال مودم (`Baseband`) بالاست و در گام بعدی سراغ کدام اجزا می‌روید؟\n3. وقتی مشتری می‌گوید **دکمه روشن کردن وای‌فای در تنظیمات گوشی خاکستری شده و اصلاً تکان نمی‌خورد**، در مقایسه با حالتی که **وای‌فای روشن می‌شود اما هیچ مودمی را پیدا نمی‌کند**، تفاوت تشخیصی میان این دو در چیست؟\n4. مشتری گوشی‌ای آورده که **هیچ‌یک از دوربین‌های عقب و حتی چراغ‌قوه آن باز نمی‌شوند** و صفحه دوربین سیاه می‌ماند. در حالی که به برد دست نزده‌اید، چرا اولین کارِ هوشمندانه پس از باز کردن قاب، جدا کردن موقتِ **فلت دوربین جلو** و تست مجدد دوربین عقب است؟\n5. در تست صوتی یک گوشی متوجه می‌شوید در برنامه **ضبط صدا**، میکروفون خیلی شفاف کار می‌کند و صدای خودتان را هم از بلندگو می‌شنوید؛ اما به محض برقراری **تماس تلفنی**، نه صدای شما می‌رود و نه صدای طرف مقابل می‌آید (و دکمه اسپیکر هم خاکستری است). این نشانه دقیقاً به وجود خرابی در کجا اشاره می‌کند و چرا تعویض فیزیکی میکروفون و بلندگو بی‌فایده است؟",
+      "archived": false,
+      "created_at": "2026-12-21T23:56:39.524Z",
+      "updated_at": "2026-12-21T23:57:01.458Z"
+    }
+  ],
+  "active_textbook_id": "tb_1797897399524",
+  "active_textbook_ids": [
+    "tb_1797897399524"
+  ],
+  "next_session_id": 2,
+  "sessions": [],
+  "active_chat": [],
+  "chat_threads": [],
+  "active_thread_id": null,
+  "last_activity_at": "2026-12-21T23:57:01.458Z",
+  "settings": {
+    "retrieval_capacity": 300,
+    "mode": "strict",
+    "selected_model": "deepseek-v4.1-flash-1214",
+    "steering_preset": "auto",
+    "operating_rules": "Keep the tone casual, direct, and friendly—skip heavy lectures, formal professor talk, and robotic rule recitations. Highlight blind spots cleanly. Bridge concepts from previous textbooks whenever a sibling path matches.",
+    "font_scale": 100,
+    "hide_user_messages": false,
+    "hide_thoughts": false,
+    "theme": "light"
+  }
+}
